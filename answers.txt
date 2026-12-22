@@ -17,3 +17,21 @@ Q8)UPDATE products SET in_stock=1 WHERE name="Desk";
 Q9)DELETE FROM products WHERE name="Pen";
 
 Q10)output represents the name of products that smaller than 100. printed names: Mouse,Notebook,Pen
+
+
+Opened questions:
+
+1)The difference between git add and git commit is that git add preparing changes for a save (stage) compared to git commit that saving changes.
+
+2)Git is a tool to manage versions. with Git I save versions in my own computer. compared to GitHub that I upload and save im a remote area (server). When I do a commit I'm saving only in my computer so that's way is needed to push to GitHub. So if the computer is destroyed I have a backup in github (only if was pushed).
+
+3)A bad commit is a commit without a detailed summery to the commit. so for example entering any text that without a context to the change. A good commit is the opposite and having good detailed summery to change we focused in.
+
+4)WHERE is setting conditions in the query and without it specifically in Q9 table was deleted which means deleting all lines of data.
+
+5)A primary key is a uniqe key and we don't need to add it with INSERT command because it is a auto increment. auto increasing.
+
+
+
+
+
