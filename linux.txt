@@ -1,7 +1,8 @@
-1) command for path of directory: pwd
+1)command for path of directory: pwd
 command to get above this directory: cd ..
 
 2)mkdir logs && touch logs/app.log
 
 3)ls /etc > list_etc.txt
 
+4)The difference between > and >> is that >> adds new output and restores previous data inside. compared to > that adds new output but deletes the previous data inside.
