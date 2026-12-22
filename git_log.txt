@@ -1,0 +1,3 @@
+0c20f81 add question 4 to linux ansqwers
+b48884d add linux answers
+5b29fa7 readme add
